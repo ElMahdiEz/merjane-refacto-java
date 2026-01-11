@@ -5,8 +5,6 @@ import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
 
 public class TestUtils {
-    public TestUtils() {
-    }
 
     public static String readJsonFile(String fileName, Class<?> testClass) {
         try (InputStream resourceAsStream = testClass.getResourceAsStream(fileName)) {
